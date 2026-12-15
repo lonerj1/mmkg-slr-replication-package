@@ -5,7 +5,7 @@ This repository contains the supplementary material for a systematic literature 
 ## Contents
 
 - **Data extraction:** The structured extraction of the 15 included studies. It covers graph type, MMKG structure, construction approach, learning method, lifecycle stage evaluated, intrinsic and extrinsic quality dimensions, grounding fidelity, evaluation method, task, benchmarks and datasets, and metrics.
-- **Taxonomy coding:** The coding of each study against the classification framework, with the codebook defining each code and coding rule.
+- **Taxonomy coding:** The coding of each study against the classification framework, with the codebook defining each code and the coding rule.
 - **Quality assessment:** The scores for each study on the 13 criteria (Yes = 1, Partially = 0.5, No = 0), with assessor notes and the scoring scheme.
 
 ## How to use
