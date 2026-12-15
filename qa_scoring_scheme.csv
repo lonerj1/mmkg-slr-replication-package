@@ -1,0 +1,18 @@
+﻿Scoring scheme,
+Yes (Y) = 1,
+Partially (P) = 0.5,
+No (N) = 0,
+ID,Question
+QA1,Does the paper include at least two modalities?
+QA2,Is the study relevant to multimodal knowledge graphs and the research objectives?
+QA3,Are the research questions or objectives clearly stated?
+QA4,Is the proposed methodology/framework described in sufficient detail?
+QA5,"Are the datasets, benchmarks, or data sources clearly identified?"
+QA6,Is the experimental setup or evaluation procedure clearly explained?
+QA7,Are appropriate evaluation metrics used and reported?
+QA8,Are the results supported by empirical evidence or experiments?
+QA9,Does the study compare its approach with relevant baselines or state-of-the-art methods?
+QA10,"Are limitations, assumptions, or threats to validity discussed?"
+QA11,Are the findings clearly presented and supported by the results?
+QA12,Is sufficient information provided to enable replication or reproduction?
+QA13,"Is the study published in a peer-reviewed journal or reputable conference? Note peer-reviewed journals and established conferences = 1, 0.5 to small IEEE conferences)"

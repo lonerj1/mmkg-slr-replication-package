@@ -1,0 +1,20 @@
+group,journal,search_string,fields,results
+highest_impact,Information Fusion,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,8
+highest_impact,IEEE Transactions on Pattern Analysis and Machine Intelligence,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,1
+highest_impact,IEEE Transactions on Neural Networks and Learning Systems,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,1
+highest_impact,IEEE Transactions on Cybernetics,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,0
+highest_impact,Data Mining and Knowledge Discovery,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,6
+highest_impact,Knowledge-based Systems,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,115
+highest_impact,IEEE Transactions on Knowledge and Data Engineering,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,10
+highest_impact,IEEE Transactions on Image Processing,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,0
+highest_impact,Expert Systems with Applications,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,48
+broadening_coverage,Artificial Intelligence,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,0
+broadening_coverage,Journal of Artificial Intelligence Research,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,0
+broadening_coverage,ACM Transactions on Knowledge Discovery from Data,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,1
+broadening_coverage,Information Processing & Management,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,23
+broadening_coverage,Data Mining and Knowledge Discovery,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,7
+broadening_coverage,IEEE Transactions on Multimedia,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,29
+broadening_coverage,Pattern Recognition,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,22
+broadening_coverage,Journal of Machine Learning Research,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,0
+broadening_coverage,Semantic Web,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,0
+broadening_coverage,Journal of Web Semantics,"(""multimodal knowledge graph*"" OR ""multi-modal knowledge graph*"" OR MMKG)",any fields,2

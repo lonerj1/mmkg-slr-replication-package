@@ -1,0 +1,17 @@
+﻿Paper #,Paper title,QA1,QA2,QA3,QA4,QA5,QA6,QA7,QA8,QA9,QA10,QA11,QA12,QA13,Total score (/13),Score %,Assessor notes
+1,3MVGAT (IEEE CAIT 2023),1,1,1,1,1,0.5,1,1,1,0.5,1,0,0.5,10.5,0.8076923076923077,Short IEEE conference paper; no hyperparameters or code; future work only (video modality)
+2,HGAT-MHRec,1,0.5,1,1,1,1,1,1,1,1,1,0.5,1,12,0.9230769230769231,Explicit limitations list; graph is more a MM heterogeneous rather than a formal MMKG; Include because of high score; no code provided
+3,Educational content in network engineering (Discover AI 2026),1,1,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0,1,8,0.6153846153846154,"Custom unreleased dataset, generic baselines, weak metrics detail; no code"
+4,M4Rec (IEEE TKDE 2026),1,1,1,1,1,1,1,1,1,0.5,1,0.5,1,12,0.9230769230769231,Strong venue; future work only; no link to code found
+5,MMKG-PAR (Sustainability 2024),1,1,1,1,1,1,1,1,1,1,1,0.5,1,12.5,0.9615384615384616,Explicit limitations section; MDPI venue; no link to code found
+6,Mandari (IEEE ICME 2023),1,1,1,1,1,0.5,1,1,1,0.5,1,0.5,1,11.5,0.8846153846153846,4-page ICME paper; limited setup detail; future work only
+7,MKGCN (Electronics 2023),1,1,1,1,1,1,1,1,1,0.5,1,1,1,12.5,0.9615384615384616,Code and dataset are on GitHub; limitations as future work
+8,Multi-Modal Knowledge Graph System with Embedding Module (IEEE ICDSCNC 2024),1,1,0.5,0.5,1,0.5,1,0.5,1,0.5,0.5,0,0.5,8.5,0.6538461538461539,Very short; module vaguely described; small IEEE conference; no limitations or setup detail
+9,MMKG Recommendation based on Self-Supervised Learning,1,1,1,1,1,1,1,1,1,0.5,1,0.5,1,12,0.9230769230769231,Future work only; no link to code found
+10,Multi-view Cross Contrastive Learning for MMKG Rec (IWANN 2025),1,1,1,1,1,0.5,1,1,1,0,1,0.5,1,11,0.8461538461538461,Short LNCS paper; no limitations; setup partly given
+11,Multimodal Temporal KGE based on Mixture of Experts (Mathematics 2025),1,1,1,1,1,1,1,1,1,0,1,0.5,1,11.5,0.8846153846153846,No limitations discussed; MDPI venue
+12,MMKG Hybrid Attention Network (Concurrency Comput. 2025),1,1,1,1,1,1,1,1,1,0,1,0.5,1,11.5,0.8846153846153846,No limitations discussed; detailed hyperparameters but no code
+13,Noise-enhanced graph contrastive learning (Knowledge-Based Systems),1,0.5,1,1,1,1,1,1,1,0.5,1,1,1,12,0.9230769230769231,"Code on GitHub; user-item graph plus hypergraph, not a true KG; efficiency limitation noted"
+14,SDPDRec (Knowledge-Based Systems),1,0.5,1,1,1,1,1,1,1,0.5,1,1,1,12,0.9230769230769231,Code and datasets on GitHub; similarity graph rather than KG; future work only
+15,What Image do You Need? (WWW 2023 Companion),1,1,1,0.5,0.5,0.5,1,1,1,0,1,0.5,1,10,0.7692307692307693,5-page short paper; proprietary data; code only; no limitations
+,Mean per question,1,0.9,0.9666666666666667,0.9,0.9333333333333333,0.8,0.9666666666666667,0.9333333333333333,0.9666666666666667,0.43333333333333335,0.9333333333333333,0.5,0.9333333333333333,11.166666666666666,,

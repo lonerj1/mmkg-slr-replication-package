@@ -1,0 +1,16 @@
+﻿#,Study,D1 Graph type,D2 MMKG structure,D3 Construction,D4 Learning method,D5 Lifecycle stage,D6 Intrinsic quality,D8 Grounding,D10 Task,D11 Gold standard,Coder notes
+1,3MVGAT,RDF-i,ENT,MAN,T+G,DS,NONE,NR,REC-gen,BEH,Paper does not state graph type -  inferred RDF
+2,HGAT-MHRec,LPG-i,ATT,IE,G+O,DS,DIR,NR,REC-gen,BEH,"Closer to LPG like heterogenous graph, only embedding diagnostics; user satisfaction is argued but never measured"
+3,Education content,LPG-i,ATT,IE,G,DS+INF,IND,NR,REC-edu,BASE,Not reproducible because the dataset only available on request.Weaker paper. Declaration says no human experimentation but data was collected from 500 students and run for a semester.
+4,M4Rec,RDF-i,ENT,RULE,G+V,DS,NONE,NR,REC-POI,BEH,
+5,MMKG-PAR,HYB,ATT,RULE,T+G,DS,NONE,NR,REC-gen,BEH,
+6,Mandari,HYB,ENT,RULE,T+G+V,DS,NONE,NR,REC-POI,BEH,
+7,MKGCN,RDF,ATT,RULE,G,DS,NONE,NR,REC-gen,BEH,
+8,POI / MARS,RDF-i,ENT,RULE,T+G,DS,IND,NR,REC-POI,BEH,
+9,Self-supervised MMKG rec,HYB,ATT,RULE+INT,G+T+C,ALN+DS,NONE,NR,REC-ecom,BEH,
+10,Multi-view cross contrastive,HYB,ATT,RULE,G+C,ALN+DS,IND,NR,REC-gen,BEH,
+11,MoE temporal MMKG,RDF-i,ENT,RULE,T+G+V,DS,NONE,NR,REC-POI,BEH,
+12,Hybrid attention network,HYB,ENT,RULE,G+V,DS,NONE,NR,REC-gen,BEH,"Sheet: entity-based, later feature-based fusion (possible MIX)"
+13,Noise-enhanced contrastive,HYB,ATT+HYP,INT,G+C,DS+ALN,NONE,NR,REC-ecom,BEH,Hypergraph flag on top of attribute
+14,SDPDRec,LPG-i,ATT,INT,G+C+D,DS,NONE,NR,REC-ecom,BEH,
+15,Image selection e-commerce,RDF-i,ENT,MAN+IE,T+G+C,ALN+INF+DS,NONE,IND,RET,EXP+BEH,"Retrieval/ranking, not pure recommendation"

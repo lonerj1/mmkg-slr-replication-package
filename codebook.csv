@@ -1,0 +1,27 @@
+﻿Dimension,Code,Meaning,Coding rule
+D1 Graph type,RDF,"RDF / triple store, stated",Paper states RDF
+D1 Graph type,LPG,"Labelled property graph, stated",Paper states LPG / property graph
+D1 Graph type,HYB,Hybrid (e.g. triples + interaction graph / hypergraph),
+D1 Graph type,NS,Not stated,"Use -i suffix (e.g. LPG-i, RDF-i) when inferred; -s when stated"
+D2 Structure,ATT,Non-text asset is a node attribute / feature,
+D2 Structure,ENT,Non-text asset is an entity / tail entity,
+D2 Structure,HYP,Hypergraph,
+D2 Structure,MIX,Mixed entity and attribute,
+D3 Construction,MAN,Manual / schema-driven,
+D3 Construction,RULE,Rule-based from datasets,
+D3 Construction,IE,Machine Learning-based information extraction,
+D3 Construction,LLM,Large Language Model-extracted,
+D3 Construction,INT,Derived from interactions or feature similarity,Multi-label allowed
+D4 Learning,T,Translation-based (TransE etc.),
+D4 Learning,G,GNN / graph attention,
+D4 Learning,C,Contrastive learning,
+D4 Learning,V,Transformer / VLM as part of the model,"Frozen feature extractors alone (SBERT, ViT) do not count"
+D4 Learning,D,Diffusion,
+D4 Learning,O,Other,
+D5 Lifecycle,CON/COM/STO/ALN/INF/DS,Construction / Completion / Storage / Alignment / Inference / Downstream,Code the stage actually evaluated
+D6 Intrinsic,NONE,Not evaluated,Reported graph statistics alone = NONE
+D6 Intrinsic,IND,"Indirect (ablations, embedding quality)",
+D6 Intrinsic,DIR,Graph quality measured directly,
+D8 Grounding,NR / IND / DIR,Not reported / indirect / direct,
+D10 Task,"REC-gen/POI/edu/ecom, RET","Recommendation (general, POI, education, e-commerce) / Retrieval",
+D11 Gold standard,BEH / EXP / BASE,Behavioural / expert judgement / baselines only,
