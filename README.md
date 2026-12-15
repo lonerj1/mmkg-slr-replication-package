@@ -1,6 +1,6 @@
 # Replication Package: Systematic Literature Review on Multimodal Knowledge Graphs
 
-Supplementary materials for the systematic literature review (SLR) on multimodal knowledge graphs (MMKG). They support transparency, reproducibility, and independent verification of the findings.
+This repository contains supplementary materials for the systematic literature review (SLR) on multimodal knowledge graphs (MMKG). They support transparency, reproducibility, and independent verification of the findings.
 
 ## Contents
 
