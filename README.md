@@ -1,6 +1,6 @@
 # mmkg-slr-replication-package
 
-This repository contains the supplementary material for a systematic literature review (SLR) of multimodal knowledge graphs (MMKGs), focused on recommender-system applications. It lets readers inspect, verify and reuse the data behind the review.
+This repository contains the supplementary material for a systematic literature review (SLR) of multimodal knowledge graphs (MMKGs), focused on recommender-system applications. It enables you to inspect, verify and reuse the data behind the review.
 
 ## Contents
 
