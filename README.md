@@ -14,7 +14,7 @@ The main workbook has separate sheets for extraction, coding, codebook, quality 
 
 ## Citation
 
-If you use this material, please cite the associated paper (details to be added) using `CITATION.cff`.
+If you use this material, please cite the associated paper (details to be added).
 
 ## License
 
