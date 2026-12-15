@@ -8,7 +8,7 @@ Supplementary materials for the systematic literature review (SLR) on multimodal
 |---|---|---|
 | `search/` | `database_search.csv`, `journal_search.csv`, `README.md` | Search string, database and journal searches, and result counts. |
 | `data-extraction/` | `data_extraction.csv` | Free-text data extraction records for the 15 included studies. |
-| `data-extraction/` | `coding.csv` | Taxonomy codes (D1 onward) assigned to each included study. |
+| `data-extraction/` | `coding.csv` | Taxonomy codes assigned to each included study. |
 | `taxonomy/` | `codebook.csv` | Codebook: dimensions, codes, meanings, and coding rules. |
 | `quality-assessment/` | `quality_assessment.csv` | Quality assessment scores per study (QA1 onward). |
 | `quality-assessment/` | `qa_scoring_scheme.csv` | Scoring scheme for the quality assessment criteria. |
