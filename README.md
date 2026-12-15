@@ -9,6 +9,10 @@ Applied to any fields in every database and journal:
 ```
 ("multimodal knowledge graph*" OR "multi-modal knowledge graph*" OR MMKG)
 ```
+## Library search
+A pilot of the search strings was conducted in the university’s online library to assess their effectiveness in identifying relevant studies and to refine the search strategy prior to the database and journal searches. The searches were performed on the entire library using the initial combination of keywords, synonyms, and boolean operations: "multimodal knowledge graph*" OR "multi-modal knowledge graph*" OR MMKG) in the title field AND (evaluation OR assessment OR benchmark* OR validation) AND (usefulness OR utility OR effectiveness OR usability OR applicability OR "practical value") in any fields. This search yielded no results. It was felt that the search fields were too restrictive. 
+
+A second pilot was conducted using the same search strings but expanded to search across all fields. This yielded 15 search results which was not adequate. Given the relevant newness of the field, it was decided that the initial search strings were too narrow. A further pilot was conducted using the following strings: "multimodal knowledge graph*" OR "multi-modal knowledge graph*" OR MMKG” broadened to any field. This yielded 1025 results. After applying three (scope, article type, language) of the five-selection criterions, this yielded results of 422 potentially relevant papers that needed to be screened for actual relevance and quality. The results were labelled and exported to Microsoft Excel for screening. The selection criterion of two or more modalities required each abstract to be reviewed to establish whether the paper met that selection criteria. Therefore, the screening for quality and piloting of the selection criteria became part of the same process.
 
 ## Database search
 
@@ -55,3 +59,9 @@ These journals span knowledge representation, multimodal learning, and informati
 | Journal of Machine Learning Research | 0 |
 | Semantic Web | 0 |
 | Journal of Web Semantics | 2 |
+
+Deduplication method
+The search strategy yielded 1,264 records from the library and database searches, with an additional 274 articles identified through the targeted journal searches. In total, 1,538 records entered the deduplication process. Following export to Microsoft Excel, a hybrid deduplication approach was employed, combining AI-assisted identification with manual verification.
+Duplicate records were detected using shared DOIs, exact title matches, and comparison of key bibliographic metadata, including author names, publication year, publication venue, abstracts, URLs, and database-specific identifiers. Records demonstrating a high degree of correspondence across these elements were considered to represent the same publication and were removed. Most of the duplicates were identified and removed automatically due to clear matches across multiple fields.
+Records for which duplication status was less certain were subjected to manual review. In most cases, these records were retained, as the apparent ambiguity typically arose from the same research being published in different formats, such as conference proceedings and subsequent journal articles. Where multiple versions of the same work were identified, the most recent published version, whether a journal article or conference paper, was retained. This process ensured that a single unique record was maintained for each study prior to the screening stage. Following deduplication, 817 articles remained for quality screening and assessed against the selection criterion requiring two or more modalities.
+
