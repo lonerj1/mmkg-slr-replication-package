@@ -6,7 +6,7 @@ This repository contains supplementary materials for the systematic literature r
 
 | Folder | File | Description |
 |---|---|---|
-| `search/` | `database_search.csv`, `journal_search.csv`, `README.md` | Search string, database and journal searches, and result counts. |
+| `search/` | `database_search.csv`, `journal_search.csv`, `README.md` | Search string, library, database and journal searches, and result counts. |
 | `data-extraction/` | `data_extraction.csv` | Free-text data extraction records for the 15 included studies. |
 | `data-extraction/` | `coding.csv` | Taxonomy codes assigned to each included study. |
 | `taxonomy/` | `codebook.csv` | Codebook: dimensions, codes, meanings, and coding rules. |
